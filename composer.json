@@ -1,0 +1,8 @@
+{
+    "name": "wispr/palette",
+    "description": "Colour maths, an accessible day/night palette generator and a colour field: no dependency, no build step.",
+    "type": "library",
+    "license": "MIT",
+    "require": { "php": "^8.6" },
+    "autoload": { "psr-4": { "Wispr\\Palette\\": "src/" } }
+}

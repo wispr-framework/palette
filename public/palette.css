@@ -1,0 +1,11 @@
+/* Colour field: native picker + hex input + WCAG contrast badge. No inline style:
+   the CSP is style-src 'self', so everything here is a class. */
+.colorfield { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px; max-width: 100%; }
+.colorfield .color-pick { width: 42px; height: 36px; padding: 2px; border: 1px solid var(--line, #d9d6cc);
+  border-radius: 9px; background: var(--surface, #fff); cursor: pointer; flex: none; }
+.colorfield input[data-color-hex] { width: 92px; min-width: 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  text-transform: lowercase; }
+.colorfield .color-contrast { font-size: 12px; font-weight: 650; border-radius: 999px; padding: 2px 8px;
+  border: 1px solid var(--line, #d9d6cc); color: var(--muted, #5a6270); white-space: nowrap; }
+.colorfield .color-contrast.ok { color: var(--accent, #1f5c48); border-color: currentColor; }
+.colorfield .color-contrast.low { color: var(--danger, #a63d28); border-color: currentColor; }
